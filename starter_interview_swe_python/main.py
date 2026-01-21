@@ -7,7 +7,6 @@ app = Flask(__name__)  # type: ignore
 
 PORT = 3000
 
-
 @app.post("/data")  # type: ignore
 def post_data():
     """Parse plaintext sensor data and store it."""
